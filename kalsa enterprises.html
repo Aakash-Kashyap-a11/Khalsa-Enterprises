@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khalsa Enterprises | Premium Business Solutions</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --maroon: #630000;
+            --gold: #D4AF37;
+            --cream: #FDFBF7;
+            --text: #333;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+        body { font-family: 'Lato', sans-serif; color: var(--text); background: var(--cream); }
+
+        /* Navigation */
+        header {
+            background: #fff;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky; top: 0; z-index: 1000;
+            border-bottom: 4px solid var(--gold);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .logo { font-family: 'Playfair Display', serif; font-size: 2.5rem; color: var(--maroon); font-weight: 900; }
+        nav a { text-decoration: none; color: var(--maroon); margin-left: 25px; font-weight: 700; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; }
+        nav a:hover { color: var(--gold); }
+
+        /* 1. Hero Section */
+        .hero {
+            height: 90vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?auto=format&fit=crop&w=1500&q=80');
+            background-size: cover; background-position: center;
+            display: flex; flex-direction: column; justify-content: center; align-items: center;
+            color: #fff; text-align: center; padding: 0 20px;
+        }
+        .hero h1 { font-family: 'Playfair Display', serif; font-size: 4.5rem; margin-bottom: 20px; }
+        .hero p { font-size: 1.4rem; color: var(--gold); letter-spacing: 4px; text-transform: uppercase; margin-bottom: 40px; }
+        .btn { padding: 15px 40px; background: var(--gold); color: #fff; text-decoration: none; font-weight: 900; border-radius: 2px; transition: 0.3s; display: inline-block; }
+        .btn:hover { background: var(--maroon); transform: translateY(-3px); }
+
+        /* 2. About Us */
+        section { padding: 100px 10%; text-align: center; }
+        .title { font-family: 'Playfair Display', serif; font-size: 3rem; color: var(--maroon); margin-bottom: 10px; }
+        .divider { width: 80px; height: 3px; background: var(--gold); margin: 20px auto; }
+        
+        /* 3. Services */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 50px; }
+        .card { background: #fff; padding: 40px; border: 1px solid #eee; transition: 0.4s; border-bottom: 4px solid transparent; }
+        .card:hover { border-bottom-color: var(--gold); transform: translateY(-10px); box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .card h3 { color: var(--maroon); margin-bottom: 15px; font-family: 'Playfair Display', serif; }
+
+        /* 4. Portfolio/Gallery */
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 50px; }
+        .gallery img { width: 100%; height: 250px; object-fit: cover; border: 2px solid #fff; transition: 0.3s; filter: grayscale(50%); }
+        .gallery img:hover { filter: grayscale(0%); border-color: var(--gold); }
+
+        /* 5. Testimonials */
+        .testimonial-box { background: var(--maroon); color: #fff; padding: 60px 15%; margin-top: 50px; border-radius: 10px; }
+        .testimonial-box p { font-style: italic; font-size: 1.2rem; margin-bottom: 20px; }
+
+        /* 6. Contact Section */
+        .contact-container { display: flex; flex-wrap: wrap; gap: 40px; margin-top: 50px; text-align: left; }
+        .contact-info { flex: 1; min-width: 300px; padding: 20px; }
+        .contact-info h4 { color: var(--maroon); font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 15px; }
+        .contact-info p { margin-bottom: 10px; font-size: 1.1rem; }
+        .contact-info a { color: var(--maroon); text-decoration: none; font-weight: bold; }
+        
+        .contact-form { flex: 1.5; min-width: 300px; background: #fff; padding: 40px; border-radius: 5px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        .contact-form input, .contact-form textarea { width: 100%; padding: 15px; margin-bottom: 20px; border: 1px solid #ddd; outline: none; }
+        
+        footer { background: var(--maroon); color: #fff; padding: 40px 10%; text-align: center; }
+        .footer-logo { font-family: 'Playfair Display', serif; color: var(--gold); font-size: 2rem; margin-bottom: 10px; }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            header { flex-direction: column; padding: 10px; }
+            nav a { margin: 10px 5px; font-size: 0.7rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">KHALSA ENTERPRISES</div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Legacy of Integrity</h1>
+    <p>Kirat Karo | Purity in Every Deal</p>
+    <a href="#contact" class="btn">Get In Touch</a>
+</section>
+
+<section id="about">
+    <h2 class="title">Our Roots</h2>
+    <div class="divider"></div>
+    <p style="max-width: 800px; margin: 0 auto; line-height: 1.8; font-size: 1.1rem;">
+        Under the leadership of <strong>JASVINDER SINGH</strong>, Khalsa Enterprises is built on the foundation of trust and service. We believe that business is not just about numbers, but about the "Zubaan" (Commitment) we give to our clients. 
+        Whether it is industrial trading or textile manufacturing, we bring the royal standard to every project.
+    </p>
+</section>
+
+<section id="services" style="background: #f9f9f9;">
+    <h2 class="title">Exclusive Services</h2>
+    <div class="divider"></div>
+    <div class="grid">
+        <div class="card">
+            <h3>Textile Trading</h3>
+            <p>Sourcing and supplying premium grade fabrics with a focus on quality and durability.</p>
+        </div>
+        <div class="card">
+            <h3>Industrial Supply</h3>
+            <p>High-efficiency logistics and material supply chain solutions for modern enterprises.</p>
+        </div>
+        <div class="card">
+            <h3>Strategic Consulting</h3>
+            <p>Expert business advice to help your enterprise scale new heights in the Indian market.</p>
+        </div>
+    </div>
+</section>
+
+<section id="portfolio">
+    <h2 class="title">Our Projects</h2>
+    <div class="divider"></div>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=500&q=80" alt="Work 1">
+        <img src="https://images.unsplash.com/photo-1524275539700-cf51138f679b?auto=format&fit=crop&w=500&q=80" alt="Work 2">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=500&q=80" alt="Work 3">
+        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=500&q=80" alt="Work 4">
+    </div>
+</section>
+
+<section style="background: #fff;">
+    <div class="testimonial-box">
+        <p>"Khalsa Enterprises delivered exactly what they promised. Their transparency in business is truly commendable."</p>
+        <strong>- Sardar Gurdeep Singh, Client</strong>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="title">Connect With Us</h2>
+    <div class="divider"></div>
+    <div class="contact-container">
+        
+        <div class="contact-info">
+            <h4>Business Details</h4>
+            <p><strong>Owner:</strong> JASVINDER SINGH</p>
+            <p><strong>Phone:</strong> <a href="tel:+919899195858">+91 98991 95858</a></p>
+            <p><strong>Location:</strong> Kundli, Haryana / Amritsar, Punjab</p>
+            <br>
+            <p><em>"Always available for genuine inquiries and professional collaborations."</em></p>
+        </div>
+
+        <div class="contact-form">
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea rows="5" placeholder="How can we help you?"></textarea>
+                <button type="submit" class="btn" style="width: 100%; border: none; cursor: pointer;">Send Message</button>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <div class="footer-logo">KHALSA ENTERPRISES</div>
+    <p>Proprietor: <strong>JASVINDER SINGH</strong></p>
+    <p style="margin-top: 10px;">Honest Work | Royal Service | Global Standards</p>
+    <p style="margin-top: 20px; opacity: 0.6; font-size: 0.8rem;">© 2026. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
